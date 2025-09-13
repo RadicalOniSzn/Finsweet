@@ -1,0 +1,21 @@
+.nav-container {
+  background: #232536;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-left p {
+  font-weight: 700;
+}
+.nav-link {
+  text-decoration: none;
+  color: #ededed;
+  padding: 0 0.5rem;
+}
+.nav-right{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}

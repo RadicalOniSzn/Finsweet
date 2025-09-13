@@ -1,0 +1,26 @@
+
+
+.about-home-wrapper{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    padding: 18% 6rem;
+    margin-top: 10%;
+    gap: 3rem;
+    
+}
+
+.about-home-wrapper p{
+    color: #6d6e76;
+    margin: 1rem 0;
+    line-height: 1.5rem;
+    font-size: 16px;
+}
+
+.about-home-left{
+    width: 45%;
+}
+
+.about-time-right{
+    width: 45%;
+}

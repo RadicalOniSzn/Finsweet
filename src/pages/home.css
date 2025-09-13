@@ -1,0 +1,9 @@
+.about-home-container {
+    margin: 3rem;
+    margin-top: 3rem;
+    background-image: linear-gradient(to right, #ffd050, #ffd050, #592ea9);
+  }
+  .about-home-wrapper{
+      background: grey;
+      margin-top: 5%;
+  }

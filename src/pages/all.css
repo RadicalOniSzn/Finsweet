@@ -1,0 +1,25 @@
+.allpost-container {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    padding: 1rem;
+  }
+  .allpost-header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+  .allpost-header div {
+    width: 2px;
+    height: 1.5rem;
+    background: grey;
+  }
+  .allpost-container h2{
+      font-size: 1rem;
+      width: 65%;
+  }
+  .allpost-container:hover{
+      cursor: pointer;
+      background: #fbf6ea;
+  }
